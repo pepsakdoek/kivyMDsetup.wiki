@@ -21,10 +21,7 @@ buildozer android debug deploy run
 
 the first time it seems to be installing dependencies
 
-
-
-
-
+After all that I got an APK... but it crashes. I'll need to check how to debug.
 
 
 
