@@ -23,7 +23,7 @@ the first time it seems to be installing dependencies
 
 After all that I got an APK... but it crashes. I'll need to check how to debug.
 
-
+New day: Still not getting the APK to execute on my machine.  I build the most basic hello world kivy app, and that fails too, so I have to believe I am missing a library or something on the VM
 
 
 
